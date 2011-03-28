@@ -21,13 +21,20 @@ Javadocs:
 
 ## Usage
 
-Note that resulting jar is both an OSGi bundle, and a command-line tool (has manifest that points to 'com.ning.compress.lzf.LZF' as the class having main() method to call).
+Typical usage is by using one of programmatic interfaces
+
+* block-based interface (LZFEncoder, LZFDecoder)
+* streaming interface (LZFInputStream, LZFOutputStream)
+
+but it is also possibly to use jar as a command-line tool since it has manifest that points to 'com.ning.compress.lzf.LZF' as the class having main() method to call.
 
 This means that you can use it like:
 
-    java -jar compress-lzf-0.6.1.jar
+    java -jar compress-lzf-0.7.0.jar
   
 (which will display necessary usage arguments)
+
+Finally, jar is also a valid (and extremely simple) OSGi bundle to make it work nicely on OSGi containers.
 
 ## Related
 
