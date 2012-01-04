@@ -17,8 +17,8 @@ LZF alfgorithm itself is optimized for speed, with somewhat more modest compress
 
 Javadocs:
 
+* [0.9](http://ning.github.com/compress/javadoc/0.9.2/index.html)
 * [0.8](http://ning.github.com/compress/javadoc/0.8.4/index.html)
-* [0.7](http://ning.github.com/compress/javadoc/0.7.0/index.html)
 
 ## Usage
 
@@ -31,7 +31,7 @@ but it is also possibly to use jar as a command-line tool since it has manifest 
 
 This means that you can use it like:
 
-    java -jar compress-lzf-0.8.4.jar
+    java -jar compress-lzf-0.9.2.jar
   
 (which will display necessary usage arguments)
 
