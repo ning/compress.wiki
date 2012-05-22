@@ -17,21 +17,28 @@ LZF alfgorithm itself is optimized for speed, with somewhat more modest compress
 
 Javadocs:
 
-* [0.9.3](http://ning.github.com/compress/javadoc/0.9.3/index.html)
+* [0.9.4](http://ning.github.com/compress/javadoc/0.9.4/index.html)
 * [0.8](http://ning.github.com/compress/javadoc/0.8.4/index.html)
+
+## Download
+
+From Maven repository (http://repo1.maven.org/maven2/com/ning/compress-lzf/)
+
+* [0.9.4](http://repo1.maven.org/maven2/com/ning/compress-lzf/0.9.4/compress-lzf-0.9.4.jar)
 
 ## Usage
 
 Typical usage is by using one of programmatic interfaces
 
-* block-based interface (LZFEncoder, LZFDecoder)
-* streaming interface (LZFInputStream, LZFOutputStream)
+* block-based interface (`LZFEncoder`, `LZFDecoder`)
+* streaming interface (`LZFInputStream`, `LZFOutputStream`)
+* "push" interface (reverse of streaming): `LZFUncompressor` (NOTE: only for un-/decompression)
 
 but it is also possibly to use jar as a command-line tool since it has manifest that points to 'com.ning.compress.lzf.LZF' as the class having main() method to call.
 
 This means that you can use it like:
 
-    java -jar compress-lzf-0.9.3.jar
+    java -jar compress-lzf-0.9.4.jar
   
 (which will display necessary usage arguments)
 
