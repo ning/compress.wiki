@@ -32,20 +32,19 @@ From Maven repository (http://repo1.maven.org/maven2/com/ning/compress-lzf/)
 Typical usage is by using one of programmatic interfaces:
 
 * block-based interface (`LZFEncoder`, `LZFDecoder`)
-* streaming interface (`LZFInputStream`, `LZFOutputStream`)
+* streaming interface (`LZFInputStream`/`LZFFileInputStream`, `LZFOutputStream`/`LZFFileOutputStream`)
  * or, for 'reverse' direction: 'LZFCompressingInputStream'
 * "push" interface (reverse of streaming): `LZFUncompressor` (NOTE: only for un-/decompression)
 
-When reading compressed data from a file you can do it simply creating a `LZFInputStream` and use it fo\
-r reading content
+When reading compressed data from a file you can do it simply creating a `LZFFileInputStream` (or `LZFInputStream` for other kinds of input) and use it for reading content
 
-    InputStream in = new LZFInputStream(new FileInputStream("data.lzf"));
+    InputStream in = new LZFFileInputStream("data.lzf");
 
 (note, too, that stream is buffered: there is no need to or benefit from using `BufferedInputStream`!)
 
-and similarly you can compress content using `LZFOutputStream`:
+and similarly you can compress content using `LZFFileOutputStream` (or `LZFOutputStream`):
 
-    OutputStream out = new LZFOutputStream(new FileOutputStream("results.lzf"));
+    OutputStream out = new LZFFileOutputStream("results.lzf");
 
 or, you can even do the reverse, and _read uncompressed data, compress as you read_ by doing this:
 
@@ -64,7 +63,7 @@ It is also possibly to use jar as a command-line tool since it has manifest that
 
 This means that you can use it like:
 
-    java -jar compress-lzf-0.9.6.jar
+    java -jar compress-lzf-0.9.7.jar
   
 (which will display necessary usage arguments)
 
