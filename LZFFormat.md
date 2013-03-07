@@ -14,18 +14,24 @@ Header block is either 5 or 7 bytes long: uncompressed blocks 5, compressed bloc
 
 Both start with same 5 bytes which contains a brief signature for content auto-detection (first 2 bytes); identifies chunk type (compressed or not), and indicates length of actual stored chunk:
 
- #0 Letter 'Z' (0x5A)
- #1 Letter 'V' (0x56)
- #2 Type bits
-      * 0x00: Non-compressed chunk
-      * 0x01: Compressed chunk
-      * Other values reserved -- it is possible that in future this byte is considered a bit field, where least-significant bit determines compression status of the chunl
- #3 Chunk length: most-significant byte (MSB) 
- #4 Chunk length: least-significant byte (LSB)
+    #0: Letter 'Z' (0x5A)
+    #1: Letter 'V' (0x56)
+    #2: Type
+       0x00: Non-compressed chunk
+       0x01: Compressed chunk
+
+       Other values are reserved for future use -- it is possible that in future this byte may be
+       considered a bit field, where least-significant bit determines compression status of the chunl
+    #3, #4: `ChunkLength` (uint16): in Big Endian notation (#3 is MSB, #4 LSB). Indicates length of
+       physical chunk content that follows header.
 
 In addition, compressed chunks (type `0x01`) contain additional 2 header bytes:
 
-  
+    #5, #6: `OriginalLength` (uint16), Big-Endian -- length of original uncompressed chunk, which is
+       typically bigger than the stored (compressed) chunk.
+
+As can be seen from above, maximum length of both uncompressed input, and compressed payload is `0xFFFF` (65535 bytes).
 
 ## Payload
 
+For uncompressed chunks, header is simply followed by 
