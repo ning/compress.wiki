@@ -27,6 +27,8 @@ From Maven repository (http://repo1.maven.org/maven2/com/ning/compress-lzf/)
 
 ## Usage
 
+### Programmatic
+
 Typical usage is by using one of programmatic interfaces:
 
 * block-based interface (`LZFEncoder`, `LZFDecoder`)
@@ -34,7 +36,31 @@ Typical usage is by using one of programmatic interfaces:
  * or, for 'reverse' direction: 'LZFCompressingInputStream'
 * "push" interface (reverse of streaming): `LZFUncompressor` (NOTE: only for un-/decompression)
 
-but it is also possibly to use jar as a command-line tool since it has manifest that points to 'com.ning.compress.lzf.LZF' as the class having main() method to call.
+When reading compressed data from a file you can do it simply creating a `LZFInputStream` and use it fo\
+r reading content
+
+    InputStream in = new LZFInputStream(new FileInputStream("data.lzf"));
+
+(note, too, that stream is buffered: there is no need to or benefit from using `BufferedInputStream`!)
+
+and similarly you can compress content using `LZFOutputStream`:
+
+    OutputStream out = new LZFOutputStream(new FileOutputStream("results.lzf"));
+
+or, you can even do the reverse, and _read uncompressed data, compress as you read_ by doing this:
+
+    InputStream compressingIn = new LZFCompressingInputStream(
+
+Compressing and decompressing individual blocks is as simple:
+
+    byte[] compressed = LZFEncoder.encode(uncompressedData);
+    byte[] uncompressed = LZFDecoder.decode(compressedData);
+
+Finally, note that LZF encoded chunks have length of at most 64 kB; longer content will be split into such chunks. This is done transparently so that you can compress/uncompressed blocks of any size; chunking is handled by LZF encoders and decoders.
+
+### Command-line tool
+
+It is also possibly to use jar as a command-line tool since it has manifest that points to 'com.ning.compress.lzf.LZF' as the class having main() method to call.
 
 This means that you can use it like:
 
