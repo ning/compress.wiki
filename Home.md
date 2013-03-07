@@ -18,7 +18,7 @@ LZF alfgorithm itself is optimized for speed, with somewhat more modest compress
 
 * JavaDocs
     * [0.9.7](http://ning.github.com/compress/javadoc/0.9.7/index.html)
-* [LZF Format description](LZFFormat)
+* [LZF Format description](wiki/LZFFormat)
 
 ## Download
 
