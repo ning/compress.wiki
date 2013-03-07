@@ -34,4 +34,23 @@ As can be seen from above, maximum length of both uncompressed input, and compre
 
 ## Payload
 
-For uncompressed chunks, header is simply followed by 
+### Uncompressed
+
+For uncompressed chunks, header is simply followed by `ChunkLength` source bytes; no additional processing is done.
+
+### Compressed
+
+For compressed chunks, payload consists of a sequence of two types of segments: literal runs, and back references. The first byte of a segment (`TypeByte`) determines the type as follows:
+
+ * Values `0x00` - `0x1F` indicate a `literal run`
+ * Value `0x20` - `0xFF` indicate a `back reference`
+
+#### Compressed: literal run
+
+Literal runs are simple: the first byte indicates length between 1 and 32 bytes (that is, length is `TypeByte + 1`); and `TypeByte` is followed by `length` number of content bytes as is.
+
+#### Compressed: back-reference
+
+There are two kinds of back-references: short and long references. Difference is that short reference consists of 2 bytes, and can have run-length of at most 7 bytes; long reference can have run-length of up to 264 bytes.
+
+Short references are encoded as follows:
