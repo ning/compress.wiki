@@ -8,10 +8,11 @@ Ning-compress is a Java library for encoding and decoding data, written by Tatu 
 
 The primary compression format is LZF; but starting with version 0.9, there is also improved support for basic GZIP; latter uses low-level JDK-provided Deflate functionality (which is based on native zlib).
 
-LZF data format is compatible with the original [LZF library](http://freshmeat.net/projects/liblzf) by Marc A Lehmann. LZF Format differs slightly from some other adaptations, such as one used by [H2 database project](http://www.h2database.com) (by Thomas Mueller); although internal block compression structure is the same, block identifiers differ.
+[LZF data format](LZFFormat) library supports is compatible with the original [LZF library](http://freshmeat.net/projects/liblzf) by Marc A Lehmann.
+There are other LZF variants that differ from this, such as one used by [H2 database project](http://www.h2database.com) (by Thomas Mueller); although internal block compression structure is the same, block identifiers differ.
 This package uses the original LZF identifiers to be 100% compatible with existing command-line lzf tool(s).
 
-LZF alfgorithm itself is optimized for speed, with somewhat more modest compression: compared to GZIP, LZF can be 5-6 times as fast to compress, and twice as fast to decompress.
+LZF alfgorithm itself is optimized for speed, with somewhat more modest compression: compared to GZIP, LZF can be 6-8 times as fast to compress, and 2-3 times as fast to decompress.
 
 ## Documentation
 
