@@ -16,15 +16,15 @@ LZF alfgorithm itself is optimized for speed, with somewhat more modest compress
 
 ## Documentation
 
-* JavaDocs:
-    * [0.9.6](http://ning.github.com/compress/javadoc/0.9.6/index.html)
+* JavaDocs
+    * [0.9.7](http://ning.github.com/compress/javadoc/0.9.7/index.html)
 * [LZF Format description](LZFFormat)
 
 ## Download
 
 From Maven repository (http://repo1.maven.org/maven2/com/ning/compress-lzf/)
 
-* [0.9.6](http://repo1.maven.org/maven2/com/ning/compress-lzf/0.9.6/compress-lzf-0.9.6.jar)
+* [0.9.7](http://repo1.maven.org/maven2/com/ning/compress-lzf/0.9.7/compress-lzf-0.9.7.jar)
 
 ## Usage
 
