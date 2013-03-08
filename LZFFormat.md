@@ -75,8 +75,8 @@ Short references are encoded as follows:
 
     #0: `TypeByte`:
       # Bits 0-4 (5 LSB): 5 Most-Significant Bits of `offset`
-      # Bits 5-7 (3 MSB): `length`, between 3 and 6 (values 1 and 2 theoretically legal, but never encoded)
-        -- values 0 and 7 prohibited since those indicate literal runs (0) and long-reference (7)
+      # Bits 5-7 (3 MSB): `run-length - 2`: encodes lengths 3 - 8 with values 1 - 6
+         -- values 0 and 7 prohibited since those indicate literal runs (0) and long-reference (7)
     #1: `Offset`: 8 LSB of 'offset'
 
 Long  references are encoded as follows:
@@ -84,7 +84,7 @@ Long  references are encoded as follows:
     #0: `TypeByte`:
       # Bits 0-4 (5 LSB): 5 Most-Significant Bits of `offset`
       # Bits 5-7 (3 MSB): constant `0x7` (to indicate type as long reference)
-    #1: `Length`: `run-length - 7` to allow references to sequences of 7 - 264 bytes
+    #1: `Length`: `run-length - 9` to allow references to sequences of 9 - 264 bytes
     #2: `Offset`: 8 LSB of 'offset'
 
 
