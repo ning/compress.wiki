@@ -17,14 +17,18 @@ LZF alfgorithm itself is optimized for speed, with somewhat more modest compress
 ## Documentation
 
 * JavaDocs
-    * [0.9.7](http://ning.github.com/compress/javadoc/0.9.7/index.html)
+    * [0.9.8](http://ning.github.com/compress/javadoc/0.9.8/index.html)
 * [LZF Format description](wiki/LZFFormat)
 
 ## Download
 
 From Maven repository (http://repo1.maven.org/maven2/com/ning/compress-lzf/)
 
-* [0.9.7](http://repo1.maven.org/maven2/com/ning/compress-lzf/0.9.7/compress-lzf-0.9.7.jar)
+* [0.9.8](http://repo1.maven.org/maven2/com/ning/compress-lzf/0.9.8/compress-lzf-0.9.8.jar)
+
+NOTE: following versions have known issues, so please avoid use:
+
+* 0.9.7: Decompression fails on certain types of binary files -- compression works
 
 ## Usage
 
@@ -64,7 +68,7 @@ It is also possibly to use jar as a command-line tool since it has manifest that
 
 This means that you can use it like:
 
-    java -jar compress-lzf-0.9.7.jar
+    java -jar compress-lzf-0.9.8.jar
   
 (which will display necessary usage arguments)
 
