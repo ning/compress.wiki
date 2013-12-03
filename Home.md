@@ -1,10 +1,10 @@
-# Home: Ning-compress
+# Home: Compress-LZF
 
-This is the Wiki home for Ning Compress library.
+This is the Wiki home for LZF Compression library ("compress-lzf", or, for historical reasons, "Ning compress").
 
 ## Overview
 
-Ning-compress is a Java library for encoding and decoding data, written by Tatu Saloranta (tatu.saloranta@iki.fi)
+Compress-LZF is a Java library for encoding and decoding data, written by Tatu Saloranta (tatu.saloranta@iki.fi)
 
 The primary compression format is LZF; but starting with version 0.9, there is also improved support for basic GZIP; latter uses low-level JDK-provided Deflate functionality (which is based on native zlib).
 
