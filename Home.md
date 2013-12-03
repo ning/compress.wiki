@@ -14,21 +14,19 @@ This package uses the original LZF identifiers to be 100% compatible with existi
 
 LZF alfgorithm itself is optimized for speed, with somewhat more modest compression: compared to GZIP, LZF can be 6-8 times as fast to compress, and 2-3 times as fast to decompress.
 
+Finally, note that library also provides for a ``parallel compressor`` implementation (`com.ning.compress.lzf.parallel.PLZOutputStream`), which can encode (compress) content using multiple processing cores: concurrent compression works on chunk-by-chunk basis (64k max chunk size) so megabyte-sized content can be processed very efficiently uing
+
 ## Documentation
 
 * JavaDocs
-    * [0.9.8](http://ning.github.com/compress/javadoc/0.9.8/index.html)
+    * [1.0.0](http://ning.github.com/compress/javadoc/1.0.0/index.html)
 * [LZF Format description](wiki/LZFFormat)
 
 ## Download
 
 From Maven repository (http://repo1.maven.org/maven2/com/ning/compress-lzf/)
 
-* [0.9.8](http://repo1.maven.org/maven2/com/ning/compress-lzf/0.9.8/compress-lzf-0.9.8.jar)
-
-NOTE: following versions have known issues, so please avoid use:
-
-* 0.9.7: Decompression fails on certain types of binary files -- compression works
+* [1.0.0](http://repo1.maven.org/maven2/com/ning/compress-lzf/1.0.0/compress-lzf-1.0.0.jar)
 
 ## Usage
 
@@ -38,7 +36,8 @@ Typical usage is by using one of programmatic interfaces:
 
 * block-based interface (`LZFEncoder`, `LZFDecoder`)
 * streaming interface (`LZFInputStream`/`LZFFileInputStream`, `LZFOutputStream`/`LZFFileOutputStream`)
- * or, for 'reverse' direction: 'LZFCompressingInputStream'
+    * or, for 'reverse' direction: 'LZFCompressingInputStream'
+    * or, for **parallel** compression: `PLZFOutputStream` 
 * "push" interface (reverse of streaming): `LZFUncompressor` (NOTE: only for un-/decompression)
 
 When reading compressed data from a file you can do it simply creating a `LZFFileInputStream` (or `LZFInputStream` for other kinds of input) and use it for reading content
