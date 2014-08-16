@@ -26,7 +26,7 @@ Finally, note that library also provides for a ``parallel compressor`` implement
 
 From Maven repository (http://repo1.maven.org/maven2/com/ning/compress-lzf/)
 
-* [1.0.2](http://repo1.maven.org/maven2/com/ning/compress-lzf/1.0.2/compress-lzf-1.0.2.jar)
+* [1.0.3](http://repo1.maven.org/maven2/com/ning/compress-lzf/1.0.3/compress-lzf-1.0.3.jar) (15-Aug-2014)
 
 ## Usage
 
@@ -52,12 +52,14 @@ and similarly you can compress content using `LZFFileOutputStream` (or `LZFOutpu
 
 or, you can even do the reverse, and _read uncompressed data, compress as you read_ by doing this:
 
-    InputStream compressingIn = new LZFCompressingInputStream(
+    InputStream compressingIn = new LZFCompressingInputStream("results.txt");
 
 Compressing and decompressing individual blocks is as simple:
 
-    byte[] compressed = LZFEncoder.encode(uncompressedData);
-    byte[] uncompressed = LZFDecoder.decode(compressedData);
+```java
+byte[] compressed = LZFEncoder.encode(uncompressedData);
+byte[] uncompressed = LZFDecoder.decode(compressedData);
+```
 
 Finally, note that LZF encoded chunks have length of at most 64 kB; longer content will be split into such chunks. This is done transparently so that you can compress/uncompressed blocks of any size; chunking is handled by LZF encoders and decoders.
 
