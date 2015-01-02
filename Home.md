@@ -61,7 +61,7 @@ byte[] compressed = LZFEncoder.encode(uncompressedData);
 byte[] uncompressed = LZFDecoder.decode(compressedData);
 ```
 
-Finally, note that LZF encoded chunks have length of at most 64 kB; longer content will be split into such chunks. This is done transparently so that you can compress/uncompressed blocks of any size; chunking is handled by LZF encoders and decoders.
+Finally, note that LZF encoded chunks have length of at most 65535 bytes; longer content will be split into such chunks. This is done transparently so that you can compress/uncompressed blocks of any size; chunking is handled by LZF encoders and decoders.
 
 ### Command-line tool
 
