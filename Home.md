@@ -26,7 +26,7 @@ Finally, note that library also provides for a ``parallel compressor`` implement
 
 From Maven repository (http://repo1.maven.org/maven2/com/ning/compress-lzf/)
 
-* [1.0.3](http://repo1.maven.org/maven2/com/ning/compress-lzf/1.0.3/compress-lzf-1.0.3.jar) (15-Aug-2014)
+* [1.1](http://repo1.maven.org/maven2/com/ning/compress-lzf/1.1/compress-lzf-1.1.jar) (January 2021)
 
 ## Usage
 
@@ -69,11 +69,14 @@ It is also possibly to use jar as a command-line tool since it has manifest that
 
 This means that you can use it like:
 
-    java -jar compress-lzf-0.9.8.jar
+    java -jar compress-lzf-1.1.jar
   
 (which will display necessary usage arguments)
 
-Finally, jar is also a valid (and extremely simple) OSGi bundle to make it work nicely on OSGi containers.
+Jar also
+
+* Is a valid (and extremely simple) OSGi bundle to make it work nicely on OSGi containers
+* Has basic Java Module (JPMS) manifest, `module-info.class`, as of version 1.1
 
 ## Related
 
