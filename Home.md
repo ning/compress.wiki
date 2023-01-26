@@ -14,7 +14,7 @@ This package uses the original LZF identifiers to be 100% compatible with existi
 
 LZF alfgorithm itself is optimized for speed, with somewhat more modest compression: compared to GZIP, LZF can be 6-8 times as fast to compress, and 2-3 times as fast to decompress.
 
-Finally, note that library also provides for a ``parallel compressor`` implementation (`com.ning.compress.lzf.parallel.PLZOutputStream`), which can encode (compress) content using multiple processing cores: concurrent compression works on chunk-by-chunk basis (64k max chunk size) so megabyte-sized content can be processed very efficiently uing
+Finally, note that library also provides for a ``parallel compressor`` implementation (`com.ning.compress.lzf.parallel.PLZOutputStream`), which can encode (compress) content using multiple processing cores: concurrent compression works on chunk-by-chunk basis (64k max chunk size) so megabyte-sized content can be processed very efficiently.
 
 ## Documentation
 
