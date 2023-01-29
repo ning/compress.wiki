@@ -26,7 +26,7 @@ Finally, note that library also provides for a ``parallel compressor`` implement
 
 From Maven repository (http://repo1.maven.org/maven2/com/ning/compress-lzf/)
 
-* [1.1.1](http://repo1.maven.org/maven2/com/ning/compress-lzf/1.1.1/compress-lzf-1.1.1.jar) (January 2023)
+* [1.1.2](http://repo1.maven.org/maven2/com/ning/compress-lzf/1.1.2/compress-lzf-1.1.2.jar) (January 2023)
 
 ## Usage
 
@@ -69,7 +69,7 @@ It is also possibly to use jar as a command-line tool since it has manifest that
 
 This means that you can use it like:
 
-    java -jar compress-lzf-1.1.1.jar
+    java -jar compress-lzf-1.1.2.jar
   
 (which will display necessary usage arguments)
 
