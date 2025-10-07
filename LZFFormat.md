@@ -1,6 +1,6 @@
 # LZF format specification / description
 
-This document describes structure of LZF data format, as originally used in [LibLZF](http://freshmeat.net/projects/liblzf) library.
+This document describes structure of LZF data format, as originally used in [LibLZF](https://software.schmorp.de/pkg/liblzf.html) library.
 LZF is the format supported by [Java LZF library](http://github.com/ning/compress).
 
 ## High-level structure
