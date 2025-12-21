@@ -26,7 +26,7 @@ Finally, note that library also provides for a ``parallel compressor`` implement
 
 From Maven repository (http://repo1.maven.org/maven2/com/ning/compress-lzf/)
 
-* [1.1.2](http://repo1.maven.org/maven2/com/ning/compress-lzf/1.1.2/compress-lzf-1.1.2.jar) (January 2023)
+* [1.1.3](http://repo1.maven.org/maven2/com/ning/compress-lzf/1.1.3/compress-lzf-1.1.3.jar) (September 2025)
 
 ## Usage
 
