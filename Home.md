@@ -19,7 +19,7 @@ Finally, note that library also provides for a ``parallel compressor`` implement
 ## Documentation
 
 * JavaDocs
-    * [1.0](http://ning.github.com/compress/javadoc/1.0.0/index.html)
+    * [1.0](http://github.com/ning/compress/javadoc/1.0.0/index.html)
 * [LZF Format description](wiki/LZFFormat)
 
 ## Download
