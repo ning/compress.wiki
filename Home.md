@@ -19,6 +19,7 @@ Finally, note that library also provides for a ``parallel compressor`` implement
 ## Documentation
 
 * JavaDocs
+    * [1.2](https://ning.github.io/compress/javadoc/1.2/index.html)
     * [1.0](https://ning.github.io/compress/javadoc/1.0.0/index.html)
 * [LZF Format description](wiki/LZFFormat)
 
@@ -26,6 +27,7 @@ Finally, note that library also provides for a ``parallel compressor`` implement
 
 From Maven repository (http://repo1.maven.org/maven2/com/ning/compress-lzf/)
 
+* [1.2.0](http://repo1.maven.org/maven2/com/ning/compress-lzf/1.2.0/compress-lzf-1.2.0.jar) (January 2026)
 * [1.1.3](http://repo1.maven.org/maven2/com/ning/compress-lzf/1.1.3/compress-lzf-1.1.3.jar) (September 2025)
 
 ## Usage
@@ -69,7 +71,7 @@ It is also possibly to use jar as a command-line tool since it has manifest that
 
 This means that you can use it like:
 
-    java -jar compress-lzf-1.1.2.jar
+    java -jar compress-lzf-1.2.0.jar
   
 (which will display necessary usage arguments)
 
